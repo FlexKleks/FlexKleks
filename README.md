@@ -25,26 +25,17 @@
 
 ### About
 
-```yaml
-name: Jonas
-handle: FlexKleks
-age: 22
-birthday: >-
-  November 23, 2003
-location: Germany
-languages: German, English
-pronouns: He/Him
-role: >-
-  Hobby Developer
-  & Sysadmin
-specialty: >-
-  Breaking things
-  in production
-started: 2018
-status: >-
-  Server probably on fire
-  right now
-```
+- **Name** Jonas
+- **Handle** FlexKleks
+- **Age** 22
+- **Birthday** November 23, 2003
+- **Location** Germany
+- **Languages** German, English
+- **Pronouns** He/Him
+- **Role** Hobby Developer & Sysadmin
+- **Specialty** Breaking things in production
+- **Started** 2018
+- **Status** Server probably on fire right now
 
 ### What I Do
 
