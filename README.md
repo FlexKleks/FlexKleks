@@ -29,16 +29,21 @@
 name: Jonas
 handle: FlexKleks
 age: 22
-birthday: November 23, 2003
+birthday: >-
+  November 23, 2003
 location: Germany
 languages: German, English
 pronouns: He/Him
-role: Hobby Developer & Sysadmin
+role: >-
+  Hobby Developer
+  & Sysadmin
 specialty: >-
-  Breaking things in production
+  Breaking things
+  in production
 started: 2018
 status: >-
-  Server probably on fire right now
+  Server probably on fire
+  right now
 ```
 
 ### What I Do
